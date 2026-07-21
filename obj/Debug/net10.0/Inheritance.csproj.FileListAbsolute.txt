@@ -1,0 +1,14 @@
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\bin\Debug\net10.0\Inheritance.exe
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\bin\Debug\net10.0\Inheritance.deps.json
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\bin\Debug\net10.0\Inheritance.runtimeconfig.json
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\bin\Debug\net10.0\Inheritance.dll
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\bin\Debug\net10.0\Inheritance.pdb
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfoInputs.cache
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.AssemblyInfo.cs
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.csproj.CoreCompileInputs.cache
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.dll
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\refint\Inheritance.dll
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.pdb
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\Inheritance.genruntimeconfig.cache
+C:\Users\soulo\Downloads\Scripting Stuff\Inheritance\obj\Debug\net10.0\ref\Inheritance.dll
